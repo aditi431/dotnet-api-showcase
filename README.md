@@ -243,9 +243,3 @@ dotnet run
 
 ---
 
-## 👤 About Me
-
-I'm Zayn, a .NET developer building a strong foundation in backend development. This repo reflects how I learn - by isolating concepts, going deep on each one and being deliberate about the decisions I make.
-
-- 🔗 [LinkedIn](https://linkedin.com/in/zaynabid)
-- 🐙 [GitHub](https://github.com/zaynabid)
